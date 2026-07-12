@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": ["Skill", "Read", "Edit", "Write"],
+    "deny": [
+      "mcp__gmail__send_email",
+      "mcp__slack__send_message",
+      "mcp__supabase__execute_sql",
+      "mcp__vercel__deploy"
+    ]
+  }
+}
